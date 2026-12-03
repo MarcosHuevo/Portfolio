@@ -1,4 +1,6 @@
 /* Portfolio de Marcos Agulló: estilos (solo CSS, sin JavaScript) */
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:100 1000;font-display:swap;src:url(fonts/DMSans.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Shantell Sans";font-style:normal;font-weight:300 800;font-display:swap;src:url(fonts/ShantellSans.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 :root{--bar:56px;color-scheme:dark;--night:#12100d;--night2:#1c1914;--shell:#f3ebd6;--yolk:#d07a00;--ink:#12100d;--line:rgba(243,235,214,.16);
 --disp:"Shantell Sans","Comic Sans MS",cursive;--body:"DM Sans",system-ui,sans-serif;--hand:"Shantell Sans","Comic Sans MS",cursive}
 @property --lx{syntax:'<percentage>';inherits:true;initial-value:70%}
@@ -7,7 +9,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:calc(var(--bar) + 12px);overflow-x:clip}
 body{margin:0;background:var(--night);color:var(--shell);font:17px/1.55 var(--body);overflow-x:clip}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--yolk);outline-offset:3px}
@@ -64,7 +66,7 @@ html:has(#calma:focus-visible) .calmab{outline:3px solid var(--yolk);outline-off
 .pill:not(.solid):hover{border-color:var(--yolk);color:var(--yolk)}
 
 /* Pantalla de carga: se va sola */
-.loader{position:fixed;inset:0;z-index:99;background:var(--night);display:grid;place-items:center;gap:14px;align-content:center;pointer-events:none;animation:gone .5s 1.1s forwards}
+.loader{position:fixed;inset:0;z-index:99;background:var(--night);display:grid;place-items:center;gap:14px;align-content:center;pointer-events:none;animation:gone .3s .5s forwards}
 .loader img{width:70px;animation:wob .5s ease-in-out infinite alternate}
 .loader p{font-family:var(--hand);margin:0}
 @keyframes gone{to{opacity:0;visibility:hidden}}
@@ -286,7 +288,7 @@ html:has(#calma:focus-visible) .calmab{outline:3px solid var(--yolk);outline-off
 .tape{background:var(--night2);color:var(--shell);overflow:hidden;border-block:1px solid var(--line);transform:rotate(-1.5deg);margin:-14px -2vw;position:relative;z-index:6}
 .tape .run{display:flex;width:max-content;animation:run 28s linear infinite}
 .tape span{font-family:var(--disp);font-weight:800;font-size:clamp(24px,3vw,40px);padding:10px 0;white-space:nowrap;display:flex;align-items:center}
-.tape i{font-style:normal}.tape b{font-family:var(--hand);color:var(--yolk);font-weight:700;margin:0 1.1em}.tape img{height:.9em;margin:0 1.1em}
+.tape i{font-style:normal}.tape b{font-family:var(--hand);color:var(--yolk);font-weight:700;margin:0 1.1em}.tape img{height:.9em;width:auto;margin:0 1.1em}
 @keyframes run{to{transform:translateX(-50%)}}
 
 /* Lo que hago (base: todo visible) */
@@ -461,6 +463,8 @@ label.chip:hover{border-color:var(--yolk)}
 .fields input:user-invalid,.fields textarea:user-invalid{border-color:#b3261e}
 .quick .pill.solid{background:var(--ink);color:var(--shell);border-color:var(--ink)}.quick .pill.solid:hover{background:var(--yolk);border-color:var(--yolk);color:var(--ink)}
 .quick .note{margin:10px 0 0;font-size:14px}
+.thanks{display:none;margin:16px 0 0;padding:16px 20px;border-radius:14px;background:var(--yolk);color:var(--ink);font-weight:700}
+.thanks:target{display:block}
 .foot .row2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;margin-top:110px;padding-top:24px;padding-bottom:30px;border-top:2px solid var(--ink);font-size:15px}
 @media(max-width:820px){.ways{grid-template-columns:1fr}.fields{grid-template-columns:1fr}}
 
