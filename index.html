@@ -227,19 +227,22 @@
         <div class="acts"><a class="pill solid" href="https://www.linkedin.com/in/marcos-agull%C3%B3-s%C3%A1nchez-516955279/" target="_blank" rel="noopener">Ver perfil</a></div>
       </div>
     </div>
-    <form class="quick" action="https://formsubmit.co/marcosagullo8103@gmail.com" method="POST" target="_blank">
+    <form class="quick" action="https://api.web3forms.com/submit" method="POST">
       <h3>O escríbeme desde aquí</h3>
-      <input type="hidden" name="_subject" value="Nuevo mensaje desde el portfolio">
-      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="access_key" value="827d3a45-0e77-4537-801e-840cc9309150">
+      <input type="hidden" name="subject" value="Nuevo mensaje desde el portfolio">
+      <input type="hidden" name="from_name" value="Portfolio Marcos Agulló">
+      <input type="hidden" name="redirect" value="https://marcoshuevo.github.io/#gracias">
       <div class="fields">
         <label>Tu nombre<input name="name" autocomplete="name" required></label>
         <label>Tu correo<input name="email" type="email" autocomplete="email" required></label>
         <label class="full">¿Qué necesitas?<textarea name="message" rows="4" required placeholder="Un cartel para un concierto en marzo, una ilustración para una portada…"></textarea></label>
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
       </div>
       <button class="pill solid" type="submit">Enviar mensaje</button>
       <p class="note">El mensaje me llega directamente al correo y te responderé a la dirección que pongas.</p>
     </form>
+    <p class="thanks" id="gracias">¡Mensaje enviado! Te responderé pronto.</p>
     <div class="row2">
       <span>© 2026 Marcos Agulló</span>
       <a href="#inicio">Volver arriba ↑</a>
